@@ -1,0 +1,29 @@
+<div class="container">
+  <h1>🔊 Semáforo Inteligente de Ruído</h1>
+  <p class="subtitle">Monitoramento sonoro em tempo real</p>
+
+  <div class="traffic-light">
+    <div class="light red" id="red"></div>
+    <div class="light yellow" id="yellow"></div>
+    <div class="light green active" id="green"></div>
+  </div>
+
+  <div class="measurement">
+    <span id="decibels">0</span>
+    <span class="unit">dB estimados</span>
+  </div>
+
+  <h2 id="status">Ambiente silencioso</h2>
+  <p id="description">O nível de ruído está baixo.</p>
+
+  <div class="buttons">
+    <button id="start">Ativar microfone</button>
+    <button id="stop" disabled>Parar medição</button>
+  </div>
+
+  <p id="message">Clique em ativar para começar.</p>
+  <p class="note">
+    Medição aproximada. Para obter dB SPL reais,
+    é necessário calibrar o microfone.
+  </p>
+</div>
