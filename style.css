@@ -1,0 +1,264 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #101827, #263b50);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  background: #ffffff;
+  color: #222;
+  width: 100%;
+  max-width: 420px;
+  padding: 30px 20px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 35px #0005;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.traffic-light {
+  background: #202020;
+  width: 115px;
+  padding: 15px;
+  border-radius: 25px;
+  margin: 0 auto 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.light {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  opacity: 0.2;
+  margin: auto;
+  transition: 0.3s;
+}
+
+.red { background: #ff2525; }
+.yellow { background: #ffd500; }
+.green { background: #20c766; }
+
+.light.active {
+  opacity: 1;
+  box-shadow: 0 0 25px currentColor;
+}
+
+.red.active { box-shadow: 0 0 25px #ff2525; }
+.yellow.active { box-shadow: 0 0 25px #ffd500; }
+.green.active { box-shadow: 0 0 25px #20c766; }
+
+.measurement {
+  margin: 15px 0;
+  font-size: 48px;
+  font-weight: bold;
+  color: #263b50;
+}
+
+.unit {
+  display: block;
+  font-size: 15px;
+  color: #777;
+  font-weight: normal;
+}
+
+h2 {
+  margin: 15px 0;
+  font-size: 23px;
+}
+
+#description {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+button {
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #1769aa;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #104e80;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#message {
+  margin-top: 18px;
+  font-size: 13px;
+  color: #555;
+}
+
+.note {
+  margin-top: 18px;
+  font-size: 11px;
+  color: #777;
+  line-height: 1.5;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #101827, #263b50);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  background: #ffffff;
+  color: #222;
+  width: 100%;
+  max-width: 420px;
+  padding: 30px 20px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 35px #0005;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.traffic-light {
+  background: #202020;
+  width: 115px;
+  padding: 15px;
+  border-radius: 25px;
+  margin: 0 auto 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.light {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  opacity: 0.2;
+  margin: auto;
+  transition: 0.3s;
+}
+
+.red { background: #ff2525; }
+.yellow { background: #ffd500; }
+.green { background: #20c766; }
+
+.light.active {
+  opacity: 1;
+  box-shadow: 0 0 25px currentColor;
+}
+
+.red.active { box-shadow: 0 0 25px #ff2525; }
+.yellow.active { box-shadow: 0 0 25px #ffd500; }
+.green.active { box-shadow: 0 0 25px #20c766; }
+
+.measurement {
+  margin: 15px 0;
+  font-size: 48px;
+  font-weight: bold;
+  color: #263b50;
+}
+
+.unit {
+  display: block;
+  font-size: 15px;
+  color: #777;
+  font-weight: normal;
+}
+
+h2 {
+  margin: 15px 0;
+  font-size: 23px;
+}
+
+#description {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+button {
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #1769aa;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #104e80;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#message {
+  margin-top: 18px;
+  font-size: 13px;
+  color: #555;
+}
+
+.note {
+  margin-top: 18px;
+  font-size: 11px;
+  color: #777;
+  line-height: 1.5;
+}
